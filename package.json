@@ -7,7 +7,7 @@
     "@types/connect": "^3.4.38",
     "@types/node": "^25.2.3",
     "@types/node-zopfli": "^2.0.5",
-    "@types/supertest": "^6.0.3",
+    "@types/supertest": "7.2.0",
     "connect": "^3.7.0",
     "eslint": "^10.0.0",
     "globals": "^17.3.0",
